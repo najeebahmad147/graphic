@@ -1,6 +1,6 @@
 !DOCTYPE html>
 html>
-head>
+head<style red colour oval shape</style>
    <title>my first website</title> 
 </head>
 <body> 
@@ -13,6 +13,31 @@ head>
     <!-- 4. inquary -->
     <h3>gallery access</h3>
     <!-- 5. Button -->
-    <button>click here</button>
-</body>
+    <button id="balloonBtn">Click here</button>
+    <!-- here you can see all balloon -->
+    <div id="balloonContainer"></div>
+<script>
+   <script>
+  // 1. Button aur Container ko JS mein pakda
+  const button = document.getElementById("balloonBtn");
+  const container = document.getElementById("balloonContainer");
+
+  // 2. Button click ka logic
+  button.addEventListener("click", function() {
+    
+    // Naya balloon element banaya
+    const balloon = document.createElement("div");
+    balloon.className = "balloon";
+    balloon.innerText = "meowww";
+
+    // 3. Balloon ko phodne (click karne) ka logic
+    balloon.addEventListener("click", function() {
+      balloon.innerText = "cute";
+      balloon.style.backgroundColor = "#ff69b4"; // Pop hone par Pink color
+    });
+
+    // 4. Container ke andar balloon add kar diya
+    container.appendChild(balloon);
+  });
+</script>
 </html>
